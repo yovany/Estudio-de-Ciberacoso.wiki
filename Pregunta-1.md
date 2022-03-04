@@ -1,6 +1,6 @@
-# Script de transformación para la Pregunta 1
+### Script de transformación para la Pregunta 1
 
-`
+```SQL
 CREATE TABLE P1
 AS
 select
@@ -11,4 +11,4 @@ select
 		when P1=2 then 'No'
 	end P1_R
 from tbl_mociba2020;
-`
+```
