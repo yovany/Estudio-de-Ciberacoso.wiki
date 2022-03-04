@@ -1,4 +1,4 @@
-
+### Script de transformación para la Pregunta 3
 ```SQL
 CREATE TABLE P3
 as
