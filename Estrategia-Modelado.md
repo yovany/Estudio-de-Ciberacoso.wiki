@@ -1,0 +1,16 @@
+Para el modelado de datos, se considero que la mejor estrategia para manipular los datos era generar un dataset por cada pregunta del formulario.
+
+
+Para la pregunta 4 a la 9 se eligió una estrategia diferente debido a la forma en que esta estructurada ejemplo:
+
+La pregunta 4 describe 10 situaciones: 
+> 1. Le envió mensajes ofensivos, con insultos o burlas   
+> 2. Le hizo llamadas ofensivas, con insultos o burlas. 
+> 3. Publicó información personal, fotos o vídeos (falsos o verdaderos) de usted para dañarlo(a).
+> 4. Lo(a) criticó en línea por su apariencia (forma de vestir, tono de piel, peso, estatura, etc.) o clase social 
+> 5. Le hizo insinuaciones o propuestas de tipo sexual que le molestaron.
+> 6. Se hizo pasar por usted para enviar información falsa, insultar o agredir a otras personas.
+> 7. Lo(a) contactó con nombres falsos para molestarle o dañarle.
+> 8. Vigiló sus sitios o cuentas en Internet para causarle molestia o daño.
+> 9. Lo(a) provocó (molestó o retó) en línea para que reaccione de forma negativa.
+> 10. Le envió fotos o vídeos de contenido sexual que le molestaron.
