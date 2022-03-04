@@ -5,5 +5,11 @@ Base de datos
 
 [mociba2020_bd.csv](https://www.inegi.org.mx/contenidos/programas/mociba/2020/microdatos/mociba2020_bd_csv.zip)
 
-El archivo cuenta con la siguiente información.
+Descripción de los campos de la base de datos.
+
+[mociba2020_fd.xlsx](https://www.inegi.org.mx/contenidos/programas/mociba/2020/doc/mociba2020_fd.xlsx)
+
+Formulario de la encuesta
+
+[mociba2020_cuestionario.pdf](https://www.inegi.org.mx/contenidos/programas/mociba/2020/doc/mociba2020_cuestionario.pdf)
 
