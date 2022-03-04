@@ -38,3 +38,9 @@ Para trabajar todos estos datos se desarrolló un ELT (Extract Load Transform)
 **2. Se cargaron los datos en una base de datos en PosgreSQL**
 
 **3. Se transformaron los datos con script en SQL**
+
+Cada Dataset incluye:
+
+1. Un campo identificador que sirve para relacionar las repuestas de todas las preguntas
+2. Un campo con la cita textual de la pregunta realizada
+3. Y un campo con la respuesta asentada en la encuesta
