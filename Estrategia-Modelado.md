@@ -15,6 +15,7 @@ La pregunta 4 describe 10 situaciones:
 > 9. Lo(a) provocó (molestó o retó) en línea para que reaccione de forma negativa.
 > 10. Le envió fotos o vídeos de contenido sexual que le molestaron.
 
+
 Para cada una de las situaciones descrita se tienen 5 preguntas:
 > 5. ¿Quiénes realizaron la situación número (RESPUESTA EN PREGUNTA 4)?
 > 6. Esta persona, ¿es hombre o mujer?
@@ -23,5 +24,8 @@ Para cada una de las situaciones descrita se tienen 5 preguntas:
 > 9. De la tarjeta 3, dígame ¿qué le provocó esta situación?
 
 
+Y esta combinación se multiplica por las 3 personas que pudieron ocasionar la situación de acoso.
+
+Lo que genera una combinación de 180 posibles respuestas, todos estos datos se concentran en un solo dataset llamado P4_Situaciones para poderlo trabajar de forma independiente de las demás preguntas.
 
 
