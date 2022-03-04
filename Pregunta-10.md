@@ -1,4 +1,4 @@
-### Script de transformación para la Pregunta 3
+### Script de transformación para la Pregunta 10
 ```SQL
 CREATE TABLE P10
 AS
