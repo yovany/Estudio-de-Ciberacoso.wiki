@@ -29,3 +29,10 @@ Y esta combinación se multiplica por las 3 personas que pudieron ocasionar la s
 Lo que genera una combinación de 180 posibles respuestas (campos), todos estos datos se concentran en un solo dataset llamado P4_Situaciones para poderlo trabajar de forma independiente de las demás preguntas.
 
 Por último se tiene un dataset de datos demográficos que permite conocer los estratos donde se desarrollan estas situaciones.
+
+
+Para trabajar todos estos datos se desarrolló un ELT (Extract Load Transform)
+
+1. Se extrajeron la datos del sitio web
+1. Se cargaron los datos en una base de datos en PosgreSQL 
+2. Se transformaron los datos con script en SQL
