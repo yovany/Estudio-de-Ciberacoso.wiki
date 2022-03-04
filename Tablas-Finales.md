@@ -30,3 +30,29 @@
 |1|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	1|	Lo(a) contactó con nombres falsos para molestarle o dañarle|	Si|	¿Quiénes realizaron la situación?|	Desconocido(a)|	Esta persona, ¿es hombre o mujer?|	Hombre|	¿Por qué cree que lo hizo?|	Otro|	Esta situación, ¿ocurrió...|	algunas veces?|	¿Qué le provocó esta situación?|	Miedo|
 |1|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	1|	Le hizo llamadas ofensivas, con insultos o burlas|	Si|	¿Quiénes realizaron la situación?|	Desconocido(a)|	Esta persona, ¿es hombre o mujer?|	Hombre|	¿Por qué cree que lo hizo?|	Por diversión|	Esta situación, ¿ocurrió...|	algunas veces?|	¿Qué le provocó esta situación?|	Enojo|
 |1|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	1|	Le envió mensajes ofensivos, con insultos o burlas	Si	¿Quiénes realizaron la situación?	Desconocido(a)|	Esta persona, ¿es hombre o mujer?|	Hombre|	¿Por qué cree que lo hizo?|	Otro|	Esta situación, ¿ocurrió...|	algunas veces?|	¿Qué le provocó esta situación?|	Enojo|
+
+
+----
+|ID_ENCUESTA|P10|P10_R|
+|----|----|----|
+|1|	¿Qué medidas ha tomado ante la(s) situación(es) que vivió (vive)?|	Bloquear (a la persona, cuenta o página)|
+|2|	¿Qué medidas ha tomado ante la(s) situación(es) que vivió (vive)?|	Bloquear (a la persona, cuenta o página)|
+|3|	¿Qué medidas ha tomado ante la(s) situación(es) que vivió (vive)?|	Ignorar o no contestar |
+
+
+
+
+----
+|ID_ENCUESTA|P11|P11_R|
+|----|----|----|
+|1|	¿Para usted qué tan importante es cuidar su información en Internet?|	Muy importante|
+|2|	¿Para usted qué tan importante es cuidar su información en Internet?|	Muy importante|
+|3|	¿Para usted qué tan importante es cuidar su información en Internet?|	Muy importante|
+
+
+----
+|ID_ENCUESTA|ESTADO|ESTADO_ABREVIADO|EDAD|TIPO_POBLACION|TAMAÑO_LOCACIÓN|ESTRATO|SEXO|NIVEL|
+|----|----|----|----|----|----|----|----|----|
+|1|	Aguascalientes|	Ags.|	48|	Población urbana|	100,000 y más habitantes|	Medio alto|	Hombre|	Preescolar o kínder|
+|2|	Aguascalientes|	Ags.|	57|	Población urbana|	100,000 y más habitantes|	Medio alto|	Hombre|	Preescolar o kínder|
+|3|	Aguascalientes|	Ags.|	30|	Población urbana|	100,000 y más habitantes|	Medio alto|	Hombre|	Preescolar o kínder|
