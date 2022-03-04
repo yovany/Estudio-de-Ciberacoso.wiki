@@ -2,6 +2,7 @@ Para este estudio se tomo como fuente un estudio llamado Módulo sobre Ciberacos
 
 
 Base de datos
+
 [mociba2020_bd.csv](https://www.inegi.org.mx/contenidos/programas/mociba/2020/microdatos/mociba2020_bd_csv.zip)
 
 El archivo cuenta con la siguiente información.
