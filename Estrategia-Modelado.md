@@ -26,6 +26,6 @@ Para cada una de las situaciones descrita se tienen 5 preguntas:
 
 Y esta combinación se multiplica por las 3 personas que pudieron ocasionar la situación de acoso.
 
-Lo que genera una combinación de 180 posibles respuestas, todos estos datos se concentran en un solo dataset llamado P4_Situaciones para poderlo trabajar de forma independiente de las demás preguntas.
+Lo que genera una combinación de 180 posibles respuestas (campos), todos estos datos se concentran en un solo dataset llamado P4_Situaciones para poderlo trabajar de forma independiente de las demás preguntas.
 
 
