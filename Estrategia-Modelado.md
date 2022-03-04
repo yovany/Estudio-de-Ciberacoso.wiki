@@ -14,3 +14,14 @@ La pregunta 4 describe 10 situaciones:
 > 8. Vigiló sus sitios o cuentas en Internet para causarle molestia o daño.
 > 9. Lo(a) provocó (molestó o retó) en línea para que reaccione de forma negativa.
 > 10. Le envió fotos o vídeos de contenido sexual que le molestaron.
+
+Para cada una de las situaciones descrita se tienen 5 preguntas:
+> 5. ¿Quiénes realizaron la situación número (RESPUESTA EN PREGUNTA 4)?
+> 6. Esta persona, ¿es hombre o mujer?
+> 7. ¿Por qué cree que lo hizo (RESPUESTA EN PREGUNTA 5)?
+> 8. Esta situación, ¿ocurrió...
+> 9. De la tarjeta 3, dígame ¿qué le provocó esta situación?
+
+
+
+
