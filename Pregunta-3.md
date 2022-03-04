@@ -12,6 +12,4 @@ select
 		else 'Otro'
 	end P3_R
 from tbl_mociba2020;
-
-select p3,p3_r, count(*) from p3 group by 1,2
 ```
