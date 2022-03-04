@@ -1,17 +1,16 @@
-### Script de transformación para la Pregunta 3
+### Script de transformación para la Pregunta 12
 ```SQL
-CREATE TABLE P3
-as
+CREATE TABLE P12
+AS
 select
 	ID_ENCUESTA,
-	'En el último año, esto es, de julio de 2018 a la fecha, ¿ha recibido correo basura (spam) o virus para dañar sus equipos o información?' as P3,
-	case		
-		when P3=1 then 'Si'
-		when P3=2 then 'No'
-		when P3=9 then 'No sabe/no responde'
-		else 'Otro'
-	end P3_R
-from tbl_mociba2020;
-
-select p3,p3_r, count(*) from p3 group by 1,2
+	'¿Para usted qué tan importante es cuidar su información en Internet?' as P12,
+	case 
+		when P12 = 1 then 'Mucho'
+		when P12 = 2 then 'Algo'
+		when P12 = 3 then '́Poco'	
+		when P12 = 4 then 'Nada'		
+		when P12 = 9 then 'No sabe / no responde'		
+	end as P12_R
+from tbl_mociba2020 ORDER BY ID_ENCUESTA;
 ```
