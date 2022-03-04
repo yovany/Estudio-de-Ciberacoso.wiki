@@ -33,6 +33,6 @@ Por último se tiene un dataset de datos demográficos que permite conocer los e
 
 Para trabajar todos estos datos se desarrolló un ELT (Extract Load Transform)
 
-1. Se extrajeron la datos del sitio web
-1. Se cargaron los datos en una base de datos en PosgreSQL 
-2. Se transformaron los datos con script en SQL
+**1. Se extrajeron la datos del sitio web**
+**1. Se cargaron los datos en una base de datos en PosgreSQL **
+**2. Se transformaron los datos con script en SQL**
