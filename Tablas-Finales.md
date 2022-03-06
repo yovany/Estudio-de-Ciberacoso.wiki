@@ -1,7 +1,4 @@
-----
-|ID_ENCUESTA|P1|P1_R|
-|----|----|----|
-
+# Tabla TBL_P2
 
 ----
 |ID_ENCUESTA|P2|P2_R|
@@ -10,6 +7,10 @@
 |3|	¿Qué medidas de seguridad realiza?|	Crear o poner contraseñas (claves, huella digital, patrón, etcétera)|
 |4|	¿Qué medidas de seguridad realiza?|	Crear o poner contraseñas (claves, huella digital, patrón, etcétera)|
 
+
+
+# Tabla TBL_P3
+
 ----
 |ID_ENCUESTA|P3|P3_R|
 |----|----|----|
@@ -17,12 +18,18 @@
 |2|	En el último año, esto es, de julio de 2018 a la fecha, ¿ha recibido correo basura (spam) o virus para dañar sus equipos o información?|	No|
 |3|	En el último año, esto es, de julio de 2018 a la fecha, ¿ha recibido correo basura (spam) o virus para dañar sus equipos o información?|	No|
 
+
+# Tabala TBL_P4
+
 ----
 |ID_ENCUESTA|P4|SITUACIÓN|P4_R|
 |----|----|----|----|
 |1|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	Le envió mensajes ofensivos, con insultos o burlas|	Si|
 |2|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	Le envió mensajes ofensivos, con insultos o burlas|	No|
 |3|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	Le envió mensajes ofensivos, con insultos o burlas|	No|
+
+
+# Tabla TBL_P4_SITUACIONES
 
 ----
 |ID_ENCUESTA|P4|ID_SITUACIÓN|SITUACIÓN|P4_R|P5|P5_R|P6|P6_R|P7|P7_R|P8|P8_R|P9|P9_R|
@@ -32,6 +39,8 @@
 |1|	En el último año, esto es, de octubre de 2019 a la fecha, dígame si por teléfono celular o Internet, ¿alguien realizó la situación...?|	1|	Le envió mensajes ofensivos, con insultos o burlas	Si	¿Quiénes realizaron la situación?	Desconocido(a)|	Esta persona, ¿es hombre o mujer?|	Hombre|	¿Por qué cree que lo hizo?|	Otro|	Esta situación, ¿ocurrió...|	algunas veces?|	¿Qué le provocó esta situación?|	Enojo|
 
 
+# Tabla TBL_P10
+
 ----
 |ID_ENCUESTA|P10|P10_R|
 |----|----|----|
@@ -40,7 +49,7 @@
 |3|	¿Qué medidas ha tomado ante la(s) situación(es) que vivió (vive)?|	Ignorar o no contestar |
 
 
-
+# Tabla TBL_P11
 
 ----
 |ID_ENCUESTA|P11|P11_R|
@@ -49,6 +58,8 @@
 |2|	¿Para usted qué tan importante es cuidar su información en Internet?|	Muy importante|
 |3|	¿Para usted qué tan importante es cuidar su información en Internet?|	Muy importante|
 
+
+# Tabla TBL_DEMOGRÁFICOS
 
 ----
 |ID_ENCUESTA|ESTADO|ESTADO_ABREVIADO|EDAD|TIPO_POBLACION|TAMAÑO_LOCACIÓN|ESTRATO|SEXO|NIVEL|
