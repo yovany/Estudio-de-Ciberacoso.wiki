@@ -1,5 +1,12 @@
 # Tabla TBL_P2
 
+-----
+|CAMPO|DESCRIPCIÓN|
+|------|------|
+|ID_ENCUESTA|Identificador unico para el formularios de la encuesta|
+|P2|Descripción textual de la pregunta del formulario|
+|P2_R|Respuesta asentada en el formulario del encuestado|
+
 ----
 |ID_ENCUESTA|P2|P2_R|
 |----|----|----|
@@ -11,6 +18,13 @@
 
 # Tabla TBL_P3
 
+-----
+|CAMPO|DESCRIPCIÓN|
+|------|------|
+|ID_ENCUESTA|Identificador unico para el formularios de la encuesta|
+|P3|Descripción textual de la pregunta del formulario|
+|P3_R|Respuesta asentada en el formulario del encuestado|
+
 ----
 |ID_ENCUESTA|P3|P3_R|
 |----|----|----|
@@ -21,6 +35,15 @@
 
 # Tabala TBL_P4
 
+-----
+|CAMPO|DESCRIPCIÓN|
+|------|------|
+|ID_ENCUESTA|Identificador unico para el formularios de la encuesta|
+|P4|Descripción textual de la situación de ciberacoso|
+|SITUACIÓN|Descripción textual de la pregunta del formulario|
+|P4_R|Respuesta asentada en el formulario del encuestado|
+
+### Muestra de los datos en la tabla
 ----
 |ID_ENCUESTA|P4|SITUACIÓN|P4_R|
 |----|----|----|----|
