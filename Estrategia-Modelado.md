@@ -2,7 +2,7 @@ Para el modelado de datos, se considero que la mejor estrategia para manipular l
 
 Esto debido a que cualquier persona que no este familiarizada con el proyecto podrá acceder de formal ágil a las métricas de más importancia del estudio, ya que el dataset original (contiene más de 200 campos) podría ser abrumador para cualquiera aún con la documentación adecuada.
 
-Esto se hace para las preguntas 1 al 3 y del 10 al 12.
+Esto se hace para las preguntas 1 a la 3 y de la 10 a la 12.
 
 Para la pregunta 4 a la 9 se eligió una estrategia diferente debido a la forma en que esta estructurada ejemplo:
 
